@@ -1,0 +1,6 @@
+.env
+bot/node_modules
+crm/node_modules
+db/backups/*.dump
+db/backups/*.sql
+.DS_Store

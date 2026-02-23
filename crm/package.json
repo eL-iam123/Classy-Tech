@@ -1,0 +1,16 @@
+{
+  "name": "classy-crm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser-based CRM for Classy Technology",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "pg": "^8.16.3"
+  }
+}
